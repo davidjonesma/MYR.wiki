@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="520"
+   height="420"
+   viewBox="0 0 137.58333 111.12501"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.1.2 (b8e25be833, 2022-02-05)"
+   sodipodi:docname="3.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="px"
+     showgrid="false"
+     units="px"
+     showguides="false"
+     inkscape:guide-bbox="true"
+     inkscape:lockguides="false"
+     inkscape:zoom="2.0938813"
+     inkscape:cx="245.71593"
+     inkscape:cy="217.29981"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <sodipodi:guide
+       position="0,55.562502"
+       orientation="0,1"
+       id="guide11"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,0,255)" />
+    <sodipodi:guide
+       position="5.2916668,111.125"
+       orientation="-1,0"
+       id="guide13"
+       inkscape:label=""
+       inkscape:locked="false"
+       inkscape:color="rgb(0,0,255)" />
+    <sodipodi:guide
+       position="132.29167,111.125"
+       orientation="-1,0"
+       id="guide15"
+       inkscape:label=""
+       inkscape:locked="false"
+       inkscape:color="rgb(0,0,255)" />
+  </sodipodi:namedview>
+  <defs
+     id="defs2">
+    <rect
+       x="269.83382"
+       y="311.38346"
+       width="226.37386"
+       height="83.576848"
+       id="rect5532" />
+    <marker
+       style="overflow:visible;"
+       id="Arrow2Send"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="Arrow2Send"
+       inkscape:isstock="true">
+      <path
+         transform="scale(0.3) rotate(180) translate(-2.3,0)"
+         d="M 8.7185878,4.0337352 L -2.2072895,0.016013256 L 8.7185884,-4.0017078 C 6.9730900,-1.6296469 6.9831476,1.6157441 8.7185878,4.0337352 z "
+         style="stroke:context-stroke;fill-rule:evenodd;fill:context-stroke;stroke-width:0.62500000;stroke-linejoin:round;"
+         id="path156879" />
+    </marker>
+    <rect
+       x="27.699756"
+       y="291.32502"
+       width="474.23892"
+       height="107.45595"
+       id="rect176333" />
+    <marker
+       style="overflow:visible"
+       id="TriangleOutM"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="TriangleOutM"
+       inkscape:isstock="true">
+      <path
+         transform="scale(0.4)"
+         style="fill-rule:evenodd;fill:context-stroke;stroke:context-stroke;stroke-width:1.0pt"
+         d="M 5.77,0.0 L -2.88,5.0 L -2.88,-5.0 L 5.77,0.0 z "
+         id="path156991" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="TriangleOutL"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="TriangleOutL"
+       inkscape:isstock="true">
+      <path
+         transform="scale(0.8)"
+         style="fill-rule:evenodd;fill:context-stroke;stroke:context-stroke;stroke-width:1.0pt"
+         d="M 5.77,0.0 L -2.88,5.0 L -2.88,-5.0 L 5.77,0.0 z "
+         id="path156988" />
+    </marker>
+    <marker
+       style="overflow:visible;"
+       id="marker157116"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lend"
+       inkscape:isstock="true">
+      <path
+         transform="scale(0.8) rotate(180) translate(12.5,0)"
+         style="fill-rule:evenodd;fill:context-stroke;stroke:context-stroke;stroke-width:1.0pt;"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         id="path157114" />
+    </marker>
+    <marker
+       style="overflow:visible;"
+       id="Arrow1Lend"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lend"
+       inkscape:isstock="true">
+      <path
+         transform="scale(0.8) rotate(180) translate(12.5,0)"
+         style="fill-rule:evenodd;fill:context-stroke;stroke:context-stroke;stroke-width:1.0pt;"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         id="path156849" />
+    </marker>
+    <rect
+       x="276.0424"
+       y="66.86148"
+       width="225.41871"
+       height="130.85747"
+       id="rect131712" />
+    <rect
+       x="277.95272"
+       y="46.325454"
+       width="210.13608"
+       height="31.997994"
+       id="rect87829" />
+    <rect
+       x="18.911282"
+       y="64.163279"
+       width="224.23378"
+       height="128.32656"
+       id="rect61027" />
+    <rect
+       x="25.32761"
+       y="71.592712"
+       width="219.50596"
+       height="119.20862"
+       id="rect46761" />
+    <linearGradient
+       id="linearGradient25339"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#c2dceb;stop-opacity:1;"
+         offset="0"
+         id="stop25337" />
+    </linearGradient>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="display:inline;fill:#c2dceb;fill-opacity:1;stroke:#000000;stroke-width:0.394818;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect83"
+       width="134.01352"
+       height="52.786434"
+       x="1.7849089"
+       y="1.7849089"
+       rx="4.1879225"
+       inkscape:label="rect83" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8.37429px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.209357"
+       x="2.3687608"
+       y="9.2270756"
+       id="text9206"
+       transform="scale(1.0303991,0.97049775)"><tspan
+         sodipodi:role="line"
+         id="tspan9204"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift Bold';stroke-width:0.209357"
+         x="2.3687608"
+         y="9.2270756">GITHUB</tspan></text>
+    <rect
+       style="fill:#c2ebd6;fill-opacity:1;stroke:#000000;stroke-width:0.470592;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect25427"
+       width="64.352325"
+       height="43.185658"
+       x="3.4102964"
+       y="9.7602968"
+       rx="4.5696936" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:6.19419px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.154855"
+       x="4.2849221"
+       y="16.619427"
+       id="text37361"
+       transform="scale(1.0727191,0.9322105)"><tspan
+         sodipodi:role="line"
+         id="tspan37359"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift Bold';stroke-width:0.154855"
+         x="4.2849221"
+         y="16.619427">MYR REPOSITORY</tspan></text>
+    <rect
+       style="fill:#c2ebd6;fill-opacity:1;stroke:#000000;stroke-width:0.410218;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect70905"
+       width="64.412704"
+       height="43.246033"
+       x="69.790527"
+       y="9.7301092"
+       rx="4.7930532" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.3187px;line-height:1.25;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.157966"
+       x="72.443245"
+       y="15.263263"
+       id="text124599"><tspan
+         sodipodi:role="line"
+         id="tspan124597"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift Bold';stroke-width:0.157966"
+         x="72.443245"
+         y="15.263263">USER FORK</tspan></text>
+    <rect
+       style="display:inline;fill:#c2dceb;fill-opacity:1;stroke:#000000;stroke-width:0.394818;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect158185"
+       width="134.01352"
+       height="52.786434"
+       x="1.7849089"
+       y="56.553661"
+       rx="4.1879225"
+       inkscape:label="rect83" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:7.43572px;line-height:1.25;font-family:sans-serif;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.185893"
+       x="3.6576309"
+       y="63.955051"
+       id="text159883"><tspan
+         sodipodi:role="line"
+         id="tspan159881"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift Bold';stroke-width:0.185893"
+         x="3.6576309"
+         y="63.955051">Local Computer</tspan></text>
+    <rect
+       style="display:inline;fill:#c2ebd6;fill-opacity:1;stroke:#000000;stroke-width:0.408205;stroke-miterlimit:4.6;stroke-dasharray:none;stroke-opacity:1"
+       id="rect165111"
+       width="131.47073"
+       height="41.943684"
+       x="2.9725845"
+       y="66.216736"
+       rx="4.6750393" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:7.15658px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.178915"
+       x="4.5639606"
+       y="72.497116"
+       id="text169087"><tspan
+         sodipodi:role="line"
+         id="tspan169085"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift Bold';stroke-width:0.178915"
+         x="4.5639606"
+         y="72.497116">Local Repository</tspan></text>
+    <rect
+       style="fill:#ebe3c2;fill-opacity:1;stroke:#000000;stroke-width:0.431104;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect200840"
+       width="63.431797"
+       height="32.112648"
+       x="4.3043823"
+       y="74.563469"
+       rx="4.958271" />
+    <rect
+       style="fill:#ebe3c2;fill-opacity:1;stroke:#000000;stroke-width:0.40243;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect202090"
+       width="63.268948"
+       height="32.145893"
+       x="69.856712"
+       y="74.546844"
+       rx="4.9111362" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:6.57247px;line-height:1.25;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.164312"
+       x="5.8731976"
+       y="80.899933"
+       id="text204398"><tspan
+         sodipodi:role="line"
+         id="tspan204396"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift Bold';stroke-width:0.164312"
+         x="5.8731976"
+         y="80.899933">DEV BRANCH</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:6.35px;line-height:0;font-family:sans-serif;letter-spacing:0px;white-space:pre;inline-size:59.1049;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="8.0870552"
+       y="85.166801"
+       id="text213812"
+       transform="translate(-1.2636024,1.3899627)"><tspan
+         x="8.0870552"
+         y="85.166801"
+         id="tspan27031"><tspan
+           style="font-size:5.64444px;line-height:1.15;font-family:Bahnschrift;-inkscape-font-specification:Bahnschrift"
+           id="tspan27029">This is the </tspan></tspan><tspan
+         x="8.0870552"
+         y="91.657906"
+         id="tspan27035"><tspan
+           style="font-size:5.64444px;line-height:1.15;font-family:Bahnschrift;-inkscape-font-specification:Bahnschrift"
+           id="tspan27033">development branch </tspan></tspan><tspan
+         x="8.0870552"
+         y="98.720098"
+         id="tspan27041"><tspan
+           style="font-size:5.64444px;line-height:1.15;font-family:Bahnschrift;-inkscape-font-specification:Bahnschrift"
+           id="tspan27037">for MYR</tspan><tspan
+           style="line-height:1.15"
+           id="tspan27039"> </tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.87493px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.146874"
+       x="71.761375"
+       y="80.525963"
+       id="text238276"><tspan
+         sodipodi:role="line"
+         id="tspan238274"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift Bold';stroke-width:0.146874"
+         x="71.761375"
+         y="80.525963">FEATURE BRANCH</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458334)"
+       id="text5530"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.3333px;line-height:1.15;font-family:Bahnschrift;-inkscape-font-specification:Bahnschrift;white-space:pre;shape-inside:url(#rect5532);fill:#000000;fill-opacity:1;stroke:none"><tspan
+         x="269.83398"
+         y="326.4445"
+         id="tspan27043">Create a feature branch </tspan><tspan
+         x="269.83398"
+         y="346.37779"
+         id="tspan27045">where you can implement a </tspan><tspan
+         x="269.83398"
+         y="366.31108"
+         id="tspan27047">feature without affecting the </tspan><tspan
+         x="269.83398"
+         y="386.24437"
+         id="tspan27049">dev branch</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.79375;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#TriangleOutM)"
+       d="m 64.06464,90.22121 c 0.569812,-0.243231 3.403005,0.257083 3.917169,0 0.247889,-0.123944 -0.0097,-0.252719 0.25272,-0.252719"
+       id="path26891" />
+  </g>
+</svg>
