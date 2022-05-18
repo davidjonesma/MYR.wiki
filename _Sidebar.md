@@ -8,7 +8,7 @@
 
 - [[Getting Learning]]
 - [[Getting Started]]
-- [[Setting up a Development Enviornment]]
+- [[Setting up a Development Environment]]
 
 **General**
 
