@@ -3,7 +3,7 @@ If you're a new web developer and have started to work on MYR, everything may be
 
 ![](Images/Directory.png)
 
-If it is your first time working with MYR, it might be hard to find exactly what files you're supposed to be working on.
+If it is your first time working with MYR, it might be hard to find exactly what files you're supposed to be working on. each file has it's own documentation through comments but figuring out where you need to be can be the difficult part.
 
 # Myr Directories
 
@@ -25,7 +25,7 @@ If it is your first time working with MYR, it might be hard to find exactly what
 
     - **actions**
 
-        This folder contains several javascript files that contain functions corresponding to site or user actions, such as a function for deleting a project saved by a user.
+        This folder contains several javascript files that contain functions that return redux actions to be dispatched to reducers to update the states of components
 
     - **components**
 
@@ -58,12 +58,28 @@ If it is your first time working with MYR, it might be hard to find exactly what
 
     - **constants**
 
-        This folder contains some constants for strings to make everything else more readable
+        This folder contains some constants for strings to use as action types for redux actions
 
     - **containers**
 
-        (Incomplete)
+        The containers folder is used to
 
     - **css**
 
         This folder has a bunch of css files to style the MYR website
+
+    - **myr**
+
+        This folder contains javascript files for the myr API, and contains myr functions, and references for thos functions. as well as information for the MYR tour
+
+    - **reducers**
+
+        This folder contains redux reducers, these are essentially event listeners that take state and an action, and return an updated state.
+
+    - **tests**
+
+        This folder contains test scripts to test the functionality of MYR and make sure everything is working properly
+
+    - **utils**
+
+        This folder contains A-Frame utils
