@@ -25,7 +25,7 @@ If it is your first time working with MYR, it might be hard to find exactly what
 
     - **actions**
 
-        This folder contains several javascript files that contain functions that return redux actions to be dispatched to reducers to update the states of components
+        This folder contains several javascript files that contain functions that return redux actions, these functions are considered to be "action creators". These actions  to be dispatched to reducers to update the states of components
 
     - **components**
 
@@ -50,7 +50,7 @@ If it is your first time working with MYR, it might be hard to find exactly what
 
         - **reference**
 
-            This folder contains react components used for rendering the reference page
+            This folder contains react components used for rendering the reference pages
 
         - **structural**
 
@@ -62,7 +62,7 @@ If it is your first time working with MYR, it might be hard to find exactly what
 
     - **containers**
 
-        The containers folder is used to
+        The containers folder contains javascript files that connect components to the redux store, and export wrapper components
 
     - **css**
 
