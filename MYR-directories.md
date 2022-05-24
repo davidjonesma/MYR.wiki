@@ -62,7 +62,7 @@ If it is your first time working with MYR, it might be hard to find exactly what
 
     - **containers**
 
-        The containers folder contains javascript files that connect components to the redux store, and export wrapper components
+        The containers folder contains javascript files that connect components to the redux store and return/export the connected components.
 
     - **css**
 
