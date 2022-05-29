@@ -19,20 +19,20 @@ git remote add upstream https://github.com/engaging-computing/MYR.git
 ```
 git checkout dev
 ```
-1. Make sure the dev branch is up to date by using
+2. Make sure the dev branch is up to date by using
 ```
 git fetch  upstream
 git pull upstream dev
 ```
-1. Create a branch for the issue/feature you are working on and switch into the new branch.
+3. Create a branch for the issue/feature you are working on and switch into the new branch.
 ```
 git branch [branch name]
 git checkout [branch name]
 ```
 
 ![](Images/3.svg)
-1. Implement feature/bug fix, test to make sure it works as expected. If so, commit your changes.
-1. Push your changes into your fork on Github.
+4. Implement feature/bug fix, test to make sure it works as expected. If so, commit your changes.
+5. Push your changes into your fork on Github.
 
 ![](Images/4.svg)
 
@@ -58,12 +58,12 @@ git remote add [username] https://github.com/[username]/MYR.git
 git fetch [username]
 git checkout [username]/[branch-name]
 ```
-1. Run the code and test it.
-1. Click the review changes in the top right corner.
-1. If you had issues, click request changes. If it worked, click approve.
-1. Create a comment explaining what you found and what system you tested it on.
-1. If the changes are ready to be merged into dev, click "merge changes" at the bottom of the screen.
-1. The lead developer or his/her designee will deploy the changes to [dev.learnmyr.org](https://dev.learnmyr.org).
+3. Run the code and test it.
+4. Click the review changes in the top right corner.
+5. If you had issues, click request changes. If it worked, click approve.
+6. Create a comment explaining what you found and what system you tested it on.
+7. If the changes are ready to be merged into dev, click "merge changes" at the bottom of the screen.
+8. The lead developer or his/her designee will deploy the changes to [dev.learnmyr.org](https://dev.learnmyr.org).
 
 # Approving a Pull Request into Master
 1. The MYR team will all test the code at [dev.learnmyr.org](https://dev.learnmyr.org).
